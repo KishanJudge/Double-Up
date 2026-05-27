@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Double Up",
+  "version": "1.0",
+  "description": "The JS Fiddler strikes again",
+  "permissions": [],
+  "host_permissions": ["<all_urls>"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
